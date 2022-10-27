@@ -33,8 +33,6 @@ Om de toegankelijkheid van een website zo goed mogelijk te maken is kleurcontras
 
 ![kleurtest](https://user-images.githubusercontent.com/112857444/198309355-6b1d82e4-9ee4-441e-a799-50fef2b4155c.png)
 
-<br>
-<br>
 2 van de 3 kleurcontrasten zijn goed. De middelste is helaas niet goed. De lichtgrijze kleur, met turquoise is niet goed zichtbaar voor mensen die kleurenblind zijn, om slecht zien. Deze kleuren worden we allemaal op deze manier gebruikt op de huidige site van Vini Mini. 
 
 
