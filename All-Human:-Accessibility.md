@@ -26,7 +26,7 @@ Vini Mini heeft als missie om voedselallergie te voorkomen bij baby’s. Hiervoo
 De site staat online op Github en kan worden bekeken. Mocht de opdrachtgever iets willen gebruiken is er hulp van de tweedejaars studenten die hier ervaring mee hebben. 
 
 <h3>Testen</h3>
-<h2>Kleurcontrast</h2>
+<h4>Kleurcontrast</h4>
 Om de toegankelijkheid van een website zo goed mogelijk te maken is kleurcontrast van groot belang. Ik heb een test gedaan met de kleurcontrasten die Vini Mini gebruikt, om te kijken of de website qua kleurcontrast goed uit de test komt. Hieronder zie je de resultaten:
 <br>
 <br>
