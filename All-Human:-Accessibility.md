@@ -30,7 +30,9 @@ De site staat online op Github en kan worden bekeken. Mocht de opdrachtgever iet
 Om de toegankelijkheid van een website zo goed mogelijk te maken is kleurcontrast van groot belang. Ik heb een test gedaan met de kleurcontrasten die Vini Mini gebruikt, om te kijken of de website qua kleurcontrast goed uit de test komt. Hieronder zie je de resultaten:
 <br>
 <br>
-![kleurtest](https://user-images.githubusercontent.com/112857444/198308709-32088cd9-6325-43ea-a35a-4ac40e4ab381.png)
+
+![kleurtest](https://user-images.githubusercontent.com/112857444/198309355-6b1d82e4-9ee4-441e-a799-50fef2b4155c.png)
+
 <br>
 <br>
 2 van de 3 kleurcontrasten zijn goed. De middelste is helaas niet goed. De lichtgrijze kleur, met turquoise is niet goed zichtbaar voor mensen die kleurenblind zijn, om slecht zien. Deze kleuren worden we allemaal op deze manier gebruikt op de huidige site van Vini Mini. 
