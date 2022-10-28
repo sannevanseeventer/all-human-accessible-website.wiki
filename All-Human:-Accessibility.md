@@ -37,6 +37,7 @@ Ik heb een Lighthouse test uitgevoerd en het resultaat is 100%. Samen met Lariss
 <h4>Handmatige test</h4>
 <i>1. The page has a logical tab order</i>
 <br>
+<br>
 <b>Verbeteringen:</b> De website heeft een duidelijke en logische tab-order. Bij de test slaat hij zelfs steeds de navigatie over. Dit is fijn, zodat je gelijk door kan in plaats van weer opnieuw de informatie van de nav te horen. Er zijn dus geen noodzakelijke verbeteringen. 
 <br>
 <br>
