@@ -29,9 +29,11 @@ De site staat online op Github en kan worden bekeken. Mocht de opdrachtgever iet
 <h4>Automatische test</h4>
 <br>
 Ik heb een Lighthouse test uitgevoerd en het resultaat is 100%. Samen met Larissa Klaassen ben ik door mijn werk heen gegaan. (zij is slechtziend en gebruikt haar screen reader vrijwel altijd). Zij was enthousiast en merkte dat het voor haar makkelijk was om de website te bezoeken. Uit de kleurcontrast test kwam dat er 1 kleurencombinatie niet goed was, maar volgens Larissa was het kleurcontrast prima.  
+<br>
 
 <img width="538" alt="Schermafbeelding 2022-10-28 om 13 31 43" src="https://user-images.githubusercontent.com/112857444/198577861-4128ef23-61c7-4a56-8976-7b269d110c8a.png">
 
+<br>
 <h4>Handmatige test</h4>
 <i>1. The page has a logical tab order</i>
 <b>Verbeteringen:</b> De website heeft een duidelijke en logische tab-order. Bij de test slaat hij zelfs steeds de navigatie over. Dit is fijn, zodat je gelijk door kan in plaats van weer opnieuw de informatie van de nav te horen. Er zijn dus geen noodzakelijke verbeteringen. 
