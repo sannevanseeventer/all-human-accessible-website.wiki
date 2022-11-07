@@ -1,25 +1,48 @@
 <h2>Opdracht</h2>
-Ontwerp en maak een component / website voor een bedrijf en presenteer het resultaat.
+Ontwerp en maak voor een opdrachtgever een component/pagina/site toegankelijk volgens WCAG richtlijnen
 <br>
 <br>
-Userstory 1: Er kunnen vragen worden gesteld aan een gebruiker over zijn / haar Mini. Zo kan er een
+Userstory: Er kunnen vragen worden gesteld aan een gebruiker over zijn / haar Mini. Zo kan er een
 advies worden gegeven over wanneer en in welke hoeveelheid wat voor producten aan het
 kind kunnen worden gegeven.
 <br>
-Userstory 2: Platform bouwen voor persoonlijke omgeving waarin dagboek wordt bijgehouden
 
 <h2>Over Vini Mini</h2>
 Vini Mini heeft als missie om voedselallergie te voorkomen bij baby’s. Hiervoor bieden ze gezonde, makkelijke en betrouwbare voedingssupplementen voor baby’s om allergenen te geven. Nu alleen nog voor pinda, maar doel is om hier ei, noten en andere allergenen aan toe te voegen. 
 
 <h2>Development Lifecycle</h2>
 <h3>Analyseren</h3>
+Tijdens de sprint review met de opdrachtgever heb ik mooie feedback mogen ontvangen over de eerste 3 pagina's. De feedback die ik onder andere kreeg over de test was dat ik een optie moest aanbieden om een account aan te maken. Daarnaast was het in deze sprint van belang dat de website toegankelijk moet zijn voor iedereen. 
  
 
 <h3>Ontwerpen</h3>
+Omdat de basis van het ontwerp als stond en er kleine aanpassingen nodig waren was het niet nodig om te schetsen. Ik heb kleine dingen aan het ontwerp moeten aanpassen. Bijvoorbeeld de turquoise kleur die Vini Mini gebruikt in de huisstijl heb ik iets donkerder moeten maken om het contrast te optimaliseren. Dit is voor toegankelijkheid erg belangrijk. Ook heb ik een progressbar toegevoegd aan het design van de test.
 
+<br>
+<br>
+
+<img width="1507" alt="Schermafbeelding 2022-11-07 om 14 39 01" src="https://user-images.githubusercontent.com/112857444/200328838-60575794-51bc-43bf-acaf-7461d3706fd5.png">
+
+<br>
+<br>
 
 <h3>Bouwen</h3>
+Bij het bouwen ben ik doorgegaan in de code die ik al had. Wel heb ik een aantal aanpassingen gedaan in Javascript om de progressiebar werkend te krijgen met de test. Ook heb ik een persoonlijke radio checkbox gemaakt, omdat ik de standaard radio checkbox niet mooi vond. Hier een voorbeeld hoe ik dat met code heb opgelost:
 
+```css .checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 18px;
+  width: 18px;
+  background-color:#ddd;
+  border-radius: 50%;
+}
+
+.container input:checked ~ .checkmark {
+  background-color: #649b94;
+}
+``` 
 
 
 <h3>Integreren</h3>
