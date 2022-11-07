@@ -77,10 +77,8 @@ Om de toegankelijkheid van een website zo goed mogelijk te maken is kleurcontras
 
 2 van de 3 kleurcontrasten zijn goed. De middelste is helaas niet goed. De lichtgrijze kleur, met turquoise is niet goed zichtbaar voor mensen die kleurenblind zijn, of slecht zien. Deze kleuren worden we allemaal op deze manier gebruikt op de huidige site van Vini Mini.
 
-Ik heb de turquoise kleur een paar tinten donkerder gemaakt en nu is het contrast beter toegankelijk. 
+Ik heb de turquoise kleur een paar tinten donkerder gemaakt en nu is het contrast wel toegankelijk. 
 <br>
-
-<img width="476" alt="Schermafbeelding 2022-11-07 om 15 22 19" src="https://user-images.githubusercontent.com/112857444/200333806-10adc3c1-3373-4075-8b85-3e2526bc997d.png">
 
 
 
