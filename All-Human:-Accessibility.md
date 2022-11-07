@@ -16,7 +16,7 @@ Tijdens de sprint review met de opdrachtgever heb ik mooie feedback mogen ontvan
  
 
 <h3>Ontwerpen</h3>
-Omdat de basis van het ontwerp als stond en er kleine aanpassingen nodig waren was het niet nodig om te schetsen. Ik heb kleine dingen aan het ontwerp moeten aanpassen. Bijvoorbeeld de turquoise kleur die Vini Mini gebruikt in de huisstijl heb ik iets donkerder moeten maken om het contrast te optimaliseren. Dit is voor toegankelijkheid erg belangrijk. Ook heb ik een progressbar toegevoegd aan het design van de test.
+Omdat de basis van het ontwerp al stond en er kleine aanpassingen nodig waren was het niet nodig om te schetsen. Ik heb kleine dingen aan het ontwerp moeten aanpassen. Bijvoorbeeld de turquoise kleur die Vini Mini gebruikt in de huisstijl heb ik iets donkerder moeten maken om het contrast te optimaliseren. Dit is voor toegankelijkheid erg belangrijk. Ook heb ik een progressbar toegevoegd aan het design van de test.
 
 <br>
 <br>
