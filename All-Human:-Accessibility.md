@@ -29,7 +29,9 @@ Omdat de basis van het ontwerp als stond en er kleine aanpassingen nodig waren w
 <h3>Bouwen</h3>
 Bij het bouwen ben ik doorgegaan in de code die ik al had. Wel heb ik een aantal aanpassingen gedaan in Javascript om de progressiebar werkend te krijgen met de test. Ook heb ik een persoonlijke radio checkbox gemaakt, omdat ik de standaard radio checkbox niet mooi vond. Hier een voorbeeld hoe ik dat met code heb gedaan:
 <br>
-```css 
+
+```css
+ 
 .checkmark {
   position: absolute;
   top: 0;
